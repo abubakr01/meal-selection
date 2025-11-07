@@ -1,0 +1,112 @@
+*{
+    padding: auto;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 10px;
+}
+body{
+    background-color: rgb(96, 84, 139);
+    font-family: "roboto", sans-serif;
+}
+main{
+    width: 45rem;
+    margin: 0 auto;
+    height: 100vh;
+    place-content: center;
+    color: #fff;
+}
+section{
+    display: flex;
+    justify-content: space-between;
+}
+
+section.top-section{
+     align-items: center;
+     padding: 2rem 0;
+      justify-content: center;
+     
+    div{
+        height: 7.2rem;
+        width: 7.2rem;
+        text-align: center;
+         margin: 0 2px;
+        align-content: center;
+        background-color: rgb(78, 78, 78);
+
+        &:hover:not(:nth-child(3)){
+            background-color: #3b3b3b;
+        }
+
+        &:nth-child(2){
+            margin-right: 0;
+        }
+        &:nth-child(4){
+            margin-left: 0;
+        }
+
+        &:nth-child(3){
+            height: 10rem;
+            width: 10rem;
+            background-color: rgb(41, 41, 41);
+            margin: 0;
+            box-shadow: 5px 5px 10px rgb(51, 51, 51);
+        }
+    }
+
+}
+
+section.middle-section{
+    margin: 0 6rem;
+    background-image: url("../img/food.jpg");
+    background-size: cover;
+    padding: 10rem  2rem 2rem;
+
+    h1{
+        font-size: 3rem;
+    }
+    div div{
+        align-items: center;
+        display: flex;
+
+        p{
+            margin-left: .2rem;
+            font-size: 1.5rem;
+        }
+    }
+}
+
+section.bottom-section{
+    background-color: #fff;
+    color: #858585;
+    display: block;
+    margin: 0 6rem;
+    
+   div{
+        height: 6rem;
+        align-items: center;
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid #bdbdbd;
+   
+
+       &:hover p:nth-child(2){
+            font-size: 1.8rem;
+            color: rgb(0, 0, 0);
+            transition: .05s linear all;
+        }
+
+        &:last-child{
+            border: none;
+        }
+      
+    
+    p{  
+        font-size: 1.5rem;
+        padding: 2rem;
+    
+    }
+   }
+  
+}
